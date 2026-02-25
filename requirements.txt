@@ -1,0 +1,2 @@
+# For pull_data.py (mass-pull from Snowflake without running SQL manually)
+snowflake-connector-python>=3.0.0

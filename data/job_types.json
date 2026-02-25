@@ -1,0 +1,11093 @@
+{
+"result_set": {
+"data": [
+[
+901238567,
+"hallerenterprises",
+945719608,
+" Full System Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719609,
+" Tankless Water Heater Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+508198049,
+"$49 Plumbing Inspection ",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719610,
+"$59 Heating Check",
+false
+],
+[
+901238567,
+"hallerenterprises",
+440915376,
+"$68 Heating Clean/Check",
+false
+],
+[
+901238567,
+"hallerenterprises",
+504332317,
+"$79 Drain Clog Promo",
+false
+],
+[
+901238567,
+"hallerenterprises",
+758651406,
+"$99 Comm Safety Check Promo",
+true
+],
+[
+901238567,
+"hallerenterprises",
+446777969,
+"$99 Cooling Clean/Check",
+false
+],
+[
+901238567,
+"hallerenterprises",
+459013988,
+"$99 Electrical Inspection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719611,
+"(E)Water Heater",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719612,
+"*Retail Purchase",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719638,
+"A/C - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051622,
+"AC Iced",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600216,
+"AC Iced Up_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600397,
+"AC Leak Ceiling_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051623,
+"AC Leaking",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600213,
+"AC Leaking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719639,
+"AC Maintenance",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600212,
+"AC No Cooling_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051624,
+"AC Noise",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600214,
+"AC Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051625,
+"AC Odor",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600215,
+"AC Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600226,
+"AC Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600134,
+"AN Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600136,
+"AN Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600348,
+"Access - Elec_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600349,
+"Access - Plum_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719640,
+"After Hours",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051627,
+"Air Balance",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600047,
+"Air Balance Hme_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600549,
+"Air Balance_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719641,
+"Air Handler Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051628,
+"Air Purifier Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600489,
+"Air Quality_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600449,
+"Amana SB SR070_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719642,
+"Annual Carbon Replacement",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719643,
+"Annual System Check",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600433,
+"Anode Rod Replc_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600300,
+"AtmosAir Instal_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600299,
+"AtmosAir Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719644,
+"Attic Fan Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600048,
+"BackFlow Prv Cm_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600469,
+"BackFlow Prv Rs_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051630,
+"Boiler Inspection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719645,
+"Boiler Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719646,
+"Boiler Maintenance",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719647,
+"Boiler/AC Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719648,
+"Boiler/AC Maintenance",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600325,
+"Bonding_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051631,
+"Booster Pump",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600046,
+"Bthrm Remodel_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051635,
+"C-ELEC-Bucket Truck",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051636,
+"C-ELEC-Lift Indoor",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051664,
+"C-Estimate-DC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76825834,
+"C-Estimate-ELEC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224851,
+"C-Estimate-FIRE-Fire Protection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224852,
+"C-Estimate-GEN-Generator",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051716,
+"C-Estimate-HVAC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224853,
+"C-Estimate-HVAC-AC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224854,
+"C-Estimate-HVAC-Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224855,
+"C-Estimate-HVAC-Chiller/Cooling Tower",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224856,
+"C-Estimate-HVAC-Controls",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224857,
+"C-Estimate-HVAC-Furnace",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224858,
+"C-Estimate-HVAC-Geothermal",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224859,
+"C-Estimate-HVAC-PM",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224860,
+"C-Estimate-HVAC-Rooftop Unit",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224861,
+"C-Estimate-HVAC-VRF",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76825705,
+"C-Estimate-PLM",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224862,
+"C-Estimate-PLM-Backflow Preventer",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224863,
+"C-Estimate-PLM-Booster Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224864,
+"C-Estimate-PLM-Sump Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224865,
+"C-Estimate-PLM-Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224866,
+"C-Estimate-PLM-Water Quality",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224867,
+"C-Estimate-PLM-Well Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224868,
+"C-Estimate-SPR",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103566474,
+"C-Install-ELEC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224869,
+"C-Install-ELEC-Recall",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224870,
+"C-Install-FIRE-Fire Protection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224871,
+"C-Install-FIRE-Recall",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224872,
+"C-Install-GEN-Generator",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224873,
+"C-Install-GEN-Recall",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103570440,
+"C-Install-HVAC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224874,
+"C-Install-HVAC-AC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224875,
+"C-Install-HVAC-AC Start-up",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224876,
+"C-Install-HVAC-Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224877,
+"C-Install-HVAC-Boiler-Steam",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224878,
+"C-Install-HVAC-Chiller/Cooling Tower",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224879,
+"C-Install-HVAC-Combi Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224880,
+"C-Install-HVAC-Controls",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224881,
+"C-Install-HVAC-Duct Mods",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224882,
+"C-Install-HVAC-Ducted Heat Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224883,
+"C-Install-HVAC-Ductless/Mini-Split",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224884,
+"C-Install-HVAC-Furnace",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224885,
+"C-Install-HVAC-Furnace-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224886,
+"C-Install-HVAC-Geothermal",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224887,
+"C-Install-HVAC-Recall",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224888,
+"C-Install-HVAC-Rooftop Unit",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224889,
+"C-Install-HVAC-VRF",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103565963,
+"C-Install-PLM",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224890,
+"C-Install-PLM-Backflow Preventer",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224891,
+"C-Install-PLM-Booster Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224892,
+"C-Install-PLM-Gas Piping",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224893,
+"C-Install-PLM-Indirect Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224894,
+"C-Install-PLM-Recall",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224895,
+"C-Install-PLM-Sump Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103620106,
+"C-Install-PLM-Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224896,
+"C-Install-PLM-Water Heater-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224897,
+"C-Install-PLM-Water Heater-Tankless",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224898,
+"C-Install-PLM-Water Quality",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224899,
+"C-Install-PLM-Well Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224900,
+"C-Install-SPR",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103614216,
+"C-Maint-DC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+506949413,
+"C-Maint-ELEC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224901,
+"C-Maint-Fire",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224902,
+"C-Maint-GEN",
+false
+],
+[
+901238567,
+"hallerenterprises",
+439770317,
+"C-Maint-General",
+true
+],
+[
+901238567,
+"hallerenterprises",
+496361149,
+"C-Maint-HVAC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103582612,
+"C-Maint-HVAC-AC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224903,
+"C-Maint-HVAC-Boiler-Gas",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051633,
+"C-Maint-HVAC-Chiller Repair",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224904,
+"C-Maint-HVAC-Controls",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76802153,
+"C-Maint-HVAC-Cooling",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224905,
+"C-Maint-HVAC-Full Cool & Heat",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103581845,
+"C-Maint-HVAC-Full Heat",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103601546,
+"C-Maint-HVAC-Full Heat Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224906,
+"C-Maint-HVAC-Furnace-Gas",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103611157,
+"C-Maint-HVAC-Tower/Chiller",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103613960,
+"C-Maint-Interim",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051660,
+"C-Maint-PLM",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051671,
+"C-Maint-PLM-Jetting",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224907,
+"C-Maint-SPR",
+false
+],
+[
+901238567,
+"hallerenterprises",
+551548258,
+"C-Maint-Subcontracted",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224908,
+"C-Repair-DC-Camera Sewer",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224909,
+"C-Repair-DC-Dig",
+true
+],
+[
+901238567,
+"hallerenterprises",
+535627916,
+"C-Repair-DC-Drain/Clog",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224910,
+"C-Repair-DC-Grease Trap",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103144713,
+"C-Repair-DC-Jet",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224911,
+"C-Repair-DC-Pipe Lining",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224912,
+"C-Repair-DC-Sewer Ejector Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148297,
+"C-Repair-DC-Sewer Line",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224913,
+"C-Repair-DC-Sewer Odor",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103615496,
+"C-Repair-ELEC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224914,
+"C-Repair-FIRE-Fire Protection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224915,
+"C-Repair-GEN-Generator",
+true
+],
+[
+901238567,
+"hallerenterprises",
+941723909,
+"C-Repair-HVAC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103175816,
+"C-Repair-HVAC-AC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148811,
+"C-Repair-HVAC-Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103149452,
+"C-Repair-HVAC-Boiler-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103618969,
+"C-Repair-HVAC-Boiler-Steam",
+true
+],
+[
+901238567,
+"hallerenterprises",
+462787305,
+"C-Repair-HVAC-CNH Repair",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145224,
+"C-Repair-HVAC-CO Leak",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051638,
+"C-Repair-HVAC-Chiller/Cooling Tower",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224916,
+"C-Repair-HVAC-Combi Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148937,
+"C-Repair-HVAC-Controls",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224917,
+"C-Repair-HVAC-Duct Mods",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224918,
+"C-Repair-HVAC-Ducted Heat Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224919,
+"C-Repair-HVAC-Ductless/Mini-Split",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103146249,
+"C-Repair-HVAC-Furnace",
+true
+],
+[
+901238567,
+"hallerenterprises",
+432619218,
+"C-Repair-HVAC-Furnace-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103614477,
+"C-Repair-HVAC-Gas Odor",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103149581,
+"C-Repair-HVAC-Geothermal",
+true
+],
+[
+901238567,
+"hallerenterprises",
+413510731,
+"C-Repair-HVAC-Heat",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051711,
+"C-Repair-HVAC-Heat Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224920,
+"C-Repair-HVAC-Indirect Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103616011,
+"C-Repair-HVAC-Leak Search",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051789,
+"C-Repair-HVAC-Rooftop Unit",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224921,
+"C-Repair-HVAC-VRF",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103150600,
+"C-Repair-PLM",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145096,
+"C-Repair-PLM-Backflow Preventer",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224922,
+"C-Repair-PLM-Booster Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+471277494,
+"C-Repair-PLM-CNH Repair",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224923,
+"C-Repair-PLM-CO Leak",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224924,
+"C-Repair-PLM-Dewinterize",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224925,
+"C-Repair-PLM-Frozen Pipes/Burst Pipes",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145864,
+"C-Repair-PLM-Gas Leak",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224926,
+"C-Repair-PLM-Gas Piping",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103144841,
+"C-Repair-PLM-Plumbing Leak",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224927,
+"C-Repair-PLM-Sump Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103146634,
+"C-Repair-PLM-Toilet",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103613068,
+"C-Repair-PLM-Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+205768107,
+"C-Repair-PLM-Water Heater-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224928,
+"C-Repair-PLM-Water Heater-Tankless",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224929,
+"C-Repair-PLM-Water Quality",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224930,
+"C-Repair-PLM-Well Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224931,
+"C-Repair-PLM-Winterize",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224932,
+"C-Repair-SPR",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600061,
+"CB Comm Mult_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600004,
+"CB-Cond Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600050,
+"CB-Gas Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600052,
+"CB-No AC Refrig_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600051,
+"CB-No AC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600053,
+"CB-No Heat GB_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600054,
+"CB-No Heat GF_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600056,
+"CB-No Heat OB_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600055,
+"CB-No Heat OF_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600057,
+"CB-PartWarranty_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600293,
+"CB-PlumbFix_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600058,
+"CB-Workmanship_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600442,
+"CNC-ELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600444,
+"CNC-HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600443,
+"CNC-PLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600441,
+"CNC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600059,
+"CO DETECTED HVC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600292,
+"CO DETECTED PLU_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600594,
+"CO Detected_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600461,
+"CO Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600029,
+"COUNTERSALE_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140131457,
+"CSG HVAC Onsite Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103132686,
+"CSG Install Chiller",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058408,
+"CSG Install Cooler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103275400,
+"CSG Install Electric",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103280264,
+"CSG Install HVAC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058422,
+"CSG Install Other Refrigeration",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103278253,
+"CSG Install Plumbing",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058409,
+"CSG Install Refrigeration",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051740,
+"CSG Install Rooftop Unit",
+false
+],
+[
+901238567,
+"hallerenterprises",
+74769666,
+"CSG PM - ELEC inactive",
+false
+],
+[
+901238567,
+"hallerenterprises",
+74769282,
+"CSG PM -Multi-Trade",
+false
+],
+[
+901238567,
+"hallerenterprises",
+74769410,
+"CSG PM-HVAC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+74769922,
+"CSG PM-Refrig",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058431,
+"CSG install T&M Refrigeration",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600386,
+"CSGELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600388,
+"CSGHVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600387,
+"CSGPLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600359,
+"CSG_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719649,
+"Call Back",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600156,
+"Camera Sewer_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600479,
+"Carrier SMB1700_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600426,
+"Chandlr/HiCelng_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719650,
+"Chiller",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058404,
+"Chiller Repair Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058405,
+"Chiller Repair Noisy",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058406,
+"Chiller Repair Not Operating",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058407,
+"Chiller Repair Other",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600477,
+"CircpumpNW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600049,
+"Clog Bathtub_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600460,
+"Clog Flr Drain_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600190,
+"Clog KitchSink_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600191,
+"Clog LaundTubnd_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600163,
+"Clog Main Sewer_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600593,
+"Clog Minor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600026,
+"Clog PwdrRmSink_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600154,
+"Clog Sink_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600145,
+"Clog Toilet_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600352,
+"Clog Tub/Shwr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600148,
+"Clog Urinal_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+278,
+"Clogged Drain",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719651,
+"Clogged Sink",
+false
+],
+[
+901238567,
+"hallerenterprises",
+279,
+"Clogged Toilet",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600242,
+"Coil Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600066,
+"Comm AC Iced_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600062,
+"Comm AC Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600400,
+"Comm AC No MULT_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600064,
+"Comm AC No_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600295,
+"Comm AC Noise_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600065,
+"Comm AC Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600329,
+"Comm Chill Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600071,
+"Comm ChillNW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600422,
+"Comm Controls_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600474,
+"Comm Cool Twr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600395,
+"Comm Dehum NW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051640,
+"Comm Dewinterize",
+false
+],
+[
+901238567,
+"hallerenterprises",
+593809092,
+"Comm Drain Jet Line",
+false
+],
+[
+901238567,
+"hallerenterprises",
+758057503,
+"Comm Drain Repair From Quote",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600416,
+"Comm Elec Buckt_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600551,
+"Comm Elec Lift_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140128002,
+"Comm Elec Onsite Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140125573,
+"Comm Elec Repair From Quote",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600306,
+"Comm Elec_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600438,
+"Comm Exhaust Fn_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600621,
+"Comm FR WF Lite_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600326,
+"Comm FRES_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600067,
+"Comm GB Lk_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600373,
+"Comm GB NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600069,
+"Comm GB NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600068,
+"Comm GB Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600563,
+"Comm GF Leaking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600561,
+"Comm GF NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600562,
+"Comm GF Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600554,
+"Comm GT No cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600555,
+"Comm GT No heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600451,
+"Comm Gas Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600401,
+"Comm GasH NH MU_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600077,
+"Comm GasHtr NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600078,
+"Comm GasHtrNois_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600079,
+"Comm GasHtrOdor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600483,
+"Comm GasOdor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600550,
+"Comm HP Frozen_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600084,
+"Comm HP Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600402,
+"Comm HP NH MULT_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600087,
+"Comm HP No AC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600085,
+"Comm HP No Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600086,
+"Comm HP Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600088,
+"Comm HP Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103145352,
+"Comm HVAC Dehum Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+433261862,
+"Comm HVAC Exhaust",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103146248,
+"Comm HVAC Humidity Issue",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051745,
+"Comm HVAC IT Room No AC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103622152,
+"Comm HVAC MS Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+437243884,
+"Comm HVAC Magic Pak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103618968,
+"Comm HVAC No AC Multiple Units",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103622408,
+"Comm HVAC No Heat Multiple Units",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140131585,
+"Comm HVAC Onsite Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140134788,
+"Comm HVAC Repair From Quote",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051626,
+"Comm HVAC Start-Up",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103614220,
+"Comm HVAC Tstat Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051815,
+"Comm HVAC VAV System",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600488,
+"Comm Humidity_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600294,
+"Comm IT Rm NoAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600414,
+"Comm Leak Serch_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600447,
+"Comm MS No AC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600437,
+"Comm MS Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600305,
+"Comm MakeUp Air_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600361,
+"Comm No Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600403,
+"Comm No Ht MULT_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600311,
+"Comm OB Lk_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600374,
+"Comm OB NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600313,
+"Comm OB NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600312,
+"Comm OB Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600558,
+"Comm OF Lk_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600559,
+"Comm OF NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600560,
+"Comm OF Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600404,
+"Comm OH NH MULT_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600089,
+"Comm OH NoHeat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103613704,
+"Comm PM-Controls",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103613832,
+"Comm PM-Electric",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103611159,
+"Comm PM-Full Cool&Heat",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103614088,
+"Comm PM-Plumbing",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103614344,
+"Comm PM-Refrigeration",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600486,
+"Comm Plum Bkflw_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103145480,
+"Comm Plum Clog",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600082,
+"Comm Plum Clog_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600543,
+"Comm Plum Froze_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103145736,
+"Comm Plum Frozen/Burst Pipes",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600485,
+"Comm Plum Lk_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140131713,
+"Comm Plum Onsite Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140129282,
+"Comm Plum Repair From Quote",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600080,
+"Comm Plum Repr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600487,
+"Comm Plum Toilt_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600181,
+"Comm Plum WH In_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103620874,
+"Comm Plum WH Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600073,
+"Comm Plum WH Lk_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600075,
+"Comm Plum WH NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103617161,
+"Comm Plum WH Oil Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600308,
+"Comm Plum WH Ol_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600632,
+"Comm RF IM Down_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600634,
+"Comm RF IMClean_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600633,
+"Comm RF IMNoisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600639,
+"Comm RF Misc_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600635,
+"Comm RF PS Down_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600638,
+"Comm RF PS Ice_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600637,
+"Comm RF PS Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600636,
+"Comm RF PSNoisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600629,
+"Comm RF RI Down_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600630,
+"Comm RF RI Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600631,
+"Comm RF RINoisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600625,
+"Comm RF WC Door_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600623,
+"Comm RF WC Fan_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600622,
+"Comm RF WC HT_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600626,
+"Comm RF WC Ice_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600627,
+"Comm RF WCDrain_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600628,
+"Comm RF WCLight_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600619,
+"Comm RF WF Coil_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600618,
+"Comm RF WF Door_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600617,
+"Comm RF WF Fan_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600616,
+"Comm RF WF HT_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600620,
+"Comm RF WF Ice_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600624,
+"Comm RF WFLight_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600405,
+"Comm RTU NH MUL_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600392,
+"Comm RTU No AC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600362,
+"Comm RTU No Het_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600427,
+"Comm RTU Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058412,
+"Comm Refr Ice Machine Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058430,
+"Comm Refr Misc Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140127492,
+"Comm Refr Onsite Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103150728,
+"Comm Refr Prep Station",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058428,
+"Comm Refr Reach-In Cooler Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+140132613,
+"Comm Refr Repair From Quote",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051817,
+"Comm Refr Walk-In Cooler Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103149321,
+"Comm Refr Walk-In Freezer Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600355,
+"Comm Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600493,
+"Comm ST BL_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103175944,
+"Comm Serv Free Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600152,
+"Comm StartUp_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600090,
+"Comm SvcRepair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600091,
+"Comm TstatNW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600146,
+"Comm VAV_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+205798187,
+"Comm WH",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600074,
+"Comm WH El Nois_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600076,
+"Comm WH El Odr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600081,
+"Comm WH Gas Noi_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600083,
+"Comm WH Gas Odr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600307,
+"Comm WH Oil NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600309,
+"Comm WH Oil Noi_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600310,
+"Comm WH Oil Odr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+205798955,
+"Comm WH Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600641,
+"CommPLJetter_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600544,
+"CommPLSewerLine_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719652,
+"Commercial Callback",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719653,
+"Commercial Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+432615503,
+"Commercial HVAC Oil Furnace Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719654,
+"Commercial MTC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719655,
+"Commercial Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719656,
+"Commercial Service1",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600178,
+"Compr Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600303,
+"Cond Lk_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600473,
+"Cond Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051637,
+"Condenser Coil",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719657,
+"Condenser Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719658,
+"Construction",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719659,
+"Cooling MTC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600346,
+"DeHum Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600345,
+"DeHum Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+446711094,
+"DeWinterize (PLUM)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600093,
+"Dewinterize_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051641,
+"Dishwasher",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600375,
+"Disp HvcMajor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600369,
+"Disp HvcMinor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600367,
+"Disp NC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600368,
+"Disp NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600370,
+"Disp PlumMajor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600371,
+"Disp PlumMinor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600376,
+"DispHvcMajor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600366,
+"DispHvcMinor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600037,
+"DispNC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600036,
+"DispNH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600365,
+"DispPlumMajor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600364,
+"DispPlumMinor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051643,
+"Drain Excavation / Dig",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719660,
+"Drain Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600094,
+"DrainLineInst_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600095,
+"DrainLineRep_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+305,
+"Dryer Vent Cleaning",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051645,
+"Dryer Vent Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600358,
+"Dryer Vent Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600041,
+"Duct Clean_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719661,
+"Duct Cleaning",
+false
+],
+[
+901238567,
+"hallerenterprises",
+306,
+"Duct Cleaning - OLD",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600434,
+"Duct Mod_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600097,
+"Duct Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051647,
+"Ducted Mini-Split",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719662,
+"Ductless - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719663,
+"Ductless/Ducted - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719664,
+"Ductwork - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719665,
+"Ductwork Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719666,
+"Ductwork Maintenance",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719667,
+"Ductwork Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600104,
+"EAC Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600106,
+"EAC Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600107,
+"EAC NotWorking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600108,
+"EAC Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600598,
+"EAC Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224933,
+"ELEC-Inspection",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224934,
+"ELEC-Permit",
+true
+],
+[
+901238567,
+"hallerenterprises",
+33600459,
+"Elec Basebrd Rp_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051651,
+"Electrical",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051652,
+"Electrical Assessment",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051654,
+"Electrical Inspection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051656,
+"Electrical Residential Retro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719668,
+"Emergency",
+false
+],
+[
+901238567,
+"hallerenterprises",
+307,
+"Equipment Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600464,
+"Est-AA Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600109,
+"Est-AirPurifier_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600110,
+"Est-Attic Fan_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600462,
+"Est-Dehum Instl_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600111,
+"Est-Dryer Vent_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600112,
+"Est-Duct Clean_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600514,
+"Est-Duct repais_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600113,
+"Est-EAC Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600245,
+"Est-Electrical_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600465,
+"Est-Gas Line In_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600463,
+"Est-HEPA Instal_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600114,
+"Est-Hum Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600379,
+"Est-MultEnh_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600116,
+"Est-MultEnhance_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600118,
+"Est-PlumRemodel_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600117,
+"Est-Plum_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600115,
+"Est-Plumbing_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600119,
+"Est-Std WtrHtr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600120,
+"Est-Sump Pump_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600121,
+"Est-T-Stat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600122,
+"Est-UV Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600342,
+"Est-WaterTest_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+280,
+"Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76825833,
+"Estimate - CSG INSTALL Drain",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76825961,
+"Estimate - CSG INSTALL Multi-Trade",
+false
+],
+[
+901238567,
+"hallerenterprises",
+203667421,
+"Estimate - CSG INSTALL REFR",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103219080,
+"Estimate - CSG Install Opp",
+false
+],
+[
+901238567,
+"hallerenterprises",
+74769794,
+"Estimate - Comm PM Drain",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103216776,
+"Estimate - Comm PM Opp",
+false
+],
+[
+901238567,
+"hallerenterprises",
+74769538,
+"Estimate - Comm PM PLMB",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719669,
+"Estimate - Residential",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719670,
+"Estimate - Special Projects",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051661,
+"Estimate Baseboard",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719671,
+"Estimate Boiler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719672,
+"Estimate Condenser",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719673,
+"Estimate Ductwork",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719674,
+"Estimate Furnace",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719675,
+"Estimate IAQ",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719676,
+"Estimate Mini Split",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051672,
+"Estimate New Water Supply",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051678,
+"Estimate Plumbing",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719677,
+"Estimate Repipe",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051680,
+"Estimate Replace Main Line",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719678,
+"Estimate Sewer Line",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719679,
+"Estimate Slab Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051681,
+"Estimate Sprinklers",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719680,
+"Estimate Water Heater Tanked",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719681,
+"Estimate Water Heater Tankless",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051682,
+"Estimate Water Quality",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719682,
+"Estimate Yard Lines",
+false
+],
+[
+901238567,
+"hallerenterprises",
+499433132,
+"Estimate-ELEC-Remodel",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719683,
+"Estimate1",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051683,
+"Exhaust Fan",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051684,
+"Expansion Tank",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600587,
+"ExpertTechELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600589,
+"ExpertTechHVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600588,
+"ExpertTechPLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600583,
+"ExpertTechTime_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600396,
+"Ext Warr Purchs_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224935,
+"Fabrication",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051685,
+"Faucet",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600123,
+"Faucet Instal_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719684,
+"Faucet Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719685,
+"Faucet Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600222,
+"Faucet Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600124,
+"Faucet Replac_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+308,
+"Filter Change",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719686,
+"Filter Replacement",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600125,
+"Fixture Instal_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+281,
+"Fixture Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600126,
+"Fixture Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719687,
+"Fixture Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600481,
+"FloodStop_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600246,
+"FreeWaterTest_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051687,
+"French Drains",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600127,
+"Frozen Pipes_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051689,
+"Full System",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719688,
+"Full System Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719689,
+"Furnace Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719690,
+"Furnace Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719691,
+"Furnace/AC Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600129,
+"GB Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600162,
+"GB No Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600354,
+"GB No Hot Watr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600023,
+"GB Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600201,
+"GB Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600228,
+"GB Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600574,
+"GBC Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600128,
+"GD Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600301,
+"GD Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051697,
+"GEN RepairGenerac",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600411,
+"GF Leaking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600224,
+"GF NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600296,
+"GF No Heat Ob_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600196,
+"GF No Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600195,
+"GF Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600194,
+"GF Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600225,
+"GF Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600003,
+"GTHP No Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600002,
+"GTHP No Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600167,
+"GTHP Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600168,
+"GTHP Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600231,
+"GTHP Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+282,
+"Garbage Disposal",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719692,
+"Garbage Disposal Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719693,
+"Garbage Disposal Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719694,
+"Gas Boiler - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051692,
+"Gas Dryer",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719695,
+"Gas Furnace - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719696,
+"Gas Furnace/AC - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600377,
+"Gas Leak HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600378,
+"Gas Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719697,
+"Gas Line",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600440,
+"Gas Line instal_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719698,
+"Gas Repipe",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600381,
+"Gas Smell HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600415,
+"Gas Smell Plum_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051695,
+"Gas Stove/range",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600193,
+"GasLineRepair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600230,
+"Gen Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+295,
+"Generator Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600013,
+"Generator NW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719699,
+"GeoThermal Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+948956599,
+"Goodco Thermogrid Historical Data",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051701,
+"Grease Trap Cleaning",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600333,
+"Grinder Pump_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600063,
+"H-Comm AC Noise_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600220,
+"H-Install Humid_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600135,
+"H-WaterHPNW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600391,
+"HD Duct_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600363,
+"HD Electric_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600448,
+"HD Maint Plan_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600031,
+"HD Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600032,
+"HD Tune-up_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600412,
+"HP Frozen_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600169,
+"HP Leaking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600012,
+"HP No AC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600020,
+"HP No Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600024,
+"HP Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600035,
+"HP Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600232,
+"HP Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600034,
+"HUM Instl Bypas_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600413,
+"HUM Instl Steam_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600172,
+"HUM Leaking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600175,
+"HUM NW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600174,
+"HUM Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600176,
+"HUM Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600233,
+"HUM Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600466,
+"HUM Steam Lking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051713,
+"HVAC Com Inspection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051714,
+"HVAC Commercial Install Callback",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051715,
+"HVAC Commercial On-demand Callback",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051717,
+"HVAC Heating System Cleaning",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224936,
+"HVAC-Inspection",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051773,
+"HVAC-Permit",
+true
+],
+[
+901238567,
+"hallerenterprises",
+945719705,
+"HVAC/Plumbing - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600382,
+"HVCO HOLD_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600016,
+"HVCO_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051703,
+"Handyman",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051704,
+"Handyman Callback",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051705,
+"Handyman Services",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719700,
+"Hard Water",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719701,
+"Heat Pump - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719703,
+"Heating MTC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719702,
+"Heating Maintenance",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051707,
+"Heatmaker",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600604,
+"HoldElec_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600389,
+"Home Automation_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051708,
+"Home Depot - Duct",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051709,
+"Home Depot - Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051710,
+"Home Depot - Tune Up",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600546,
+"HomeSafetyInsp_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719704,
+"Humidifier/IAQ",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719706,
+"IAQ",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719707,
+"IAQ Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058410,
+"Ice Machine High Temperature",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058411,
+"Ice Machine Noisy",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058413,
+"Ice Machine Water Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103458,
+"Imported Default JobType",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051722,
+"Insinkerator",
+false
+],
+[
+901238567,
+"hallerenterprises",
+283,
+"Inspection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051718,
+"Inspection - HVAC Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600177,
+"InstaHot Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051726,
+"Install - Ceiling Fan",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719708,
+"Install - Drinking System",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051728,
+"Install - Electric Water Heater",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051655,
+"Install - Electrical",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051729,
+"Install - Exhaust Fan",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051686,
+"Install - Fit Out",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051731,
+"Install - Fresh Air Intake System",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76824681,
+"Install - Furnace & AC - Oil",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051735,
+"Install - G.F.I. Outlet",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051736,
+"Install - Garbage Disposal",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051737,
+"Install - Gas Piping",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051702,
+"Install - Grease Trap",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051826,
+"Install - Indirect Water Heater - Oil",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051764,
+"Install - Plumbing Remodel",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719709,
+"Install - Residential",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719710,
+"Install - Saltless Water System",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051794,
+"Install - Sewage Ejector Pump",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051741,
+"Install - Shower",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719711,
+"Install - Softener",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719712,
+"Install - Special Projects",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76825449,
+"Install - Water Heater - Gas",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76825321,
+"Install - Water Heater - Propane",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719713,
+"Install - Whole House Filtration",
+false
+],
+[
+901238567,
+"hallerenterprises",
+210249334,
+"Install Accessories",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051724,
+"Install Baseboard",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058403,
+"Install Chiller",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051727,
+"Install Dishwasher",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600597,
+"Install ELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76826601,
+"Install Electric Remodel",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76825065,
+"Install Electrical Panel",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051730,
+"Install Fixtures / Plumbing Remodel",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051733,
+"Install Furnace & AC coil only",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051734,
+"Install Furnace Oil to Gas",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600595,
+"Install HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051738,
+"Install Heat Pump w/ A/C",
+false
+],
+[
+901238567,
+"hallerenterprises",
+413469539,
+"Install Misc Plum",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600596,
+"Install PLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600603,
+"Install Smart_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051829,
+"Install Tankless Water Heater",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051742,
+"Install Toe Heater",
+false
+],
+[
+901238567,
+"hallerenterprises",
+210249974,
+"Install UV Light",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051743,
+"Install Water Lines",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76825193,
+"Install Water/Sewer Main",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051744,
+"Instant hot",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051746,
+"Jet",
+false
+],
+[
+901238567,
+"hallerenterprises",
+148600001,
+"Koh Gen Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051747,
+"Large Plumbing Installation",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600450,
+"Leak Fixture_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719714,
+"Leak Locate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719715,
+"Leak Search",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600192,
+"Leak Search_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600316,
+"Leak Sewer Line_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600350,
+"Leak Thru Ceil_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600315,
+"Leak Water Line_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+284,
+"Leaky Faucet",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600553,
+"Level OD unit_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058414,
+"Line Cooler / Rail High Temperature",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058415,
+"Line Cooler / Rail Noisy",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058416,
+"Line Cooler / Rail Not Operating",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058417,
+"Line Cooler / Rail Other",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058418,
+"Low Temp Rack Not Operating",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058419,
+"Low Temp Rack Other",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719716,
+"Low Water Pressure",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600008,
+"Low Water Prsur_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719717,
+"Low/No Water Pressure",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719724,
+"MTC - Commercial",
+true
+],
+[
+901238567,
+"hallerenterprises",
+945719725,
+"MTC - One TIme",
+true
+],
+[
+901238567,
+"hallerenterprises",
+945719726,
+"MTC- Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+945719718,
+"Main Line Service w/ Cleanouts",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719719,
+"Main Line Service w/out Cleanouts",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103147912,
+"Maintenance - Gas Furnace (Steam)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051749,
+"Make Up Air",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600240,
+"MartinsFloor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600327,
+"Media Fltr Inst_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600043,
+"MeetingTime_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719720,
+"Mercury Test (Gas Pipe Test)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058420,
+"Mid Temp Rack Not Operating",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058421,
+"Mid Temp Rack Other",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719721,
+"Mini Split Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719722,
+"Mini Split Maintenance",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600251,
+"MiniSplit NH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600297,
+"MiniSplit No AC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600252,
+"MiniSplitNois_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600250,
+"MiniSplitRepa_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600005,
+"Misc HVAC Rpair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600180,
+"Misc Instal Prt_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600045,
+"Misc Plu Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719723,
+"Misc. Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051750,
+"Mop Sink",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051751,
+"Mopsink",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600547,
+"Multi ELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600534,
+"Multi PLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600189,
+"MultipleCallBak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051658,
+"NA Estimate - Electrical",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051659,
+"NA Estimate - Generator",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051662,
+"NA Estimate Condenser Replacement",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051663,
+"NA Estimate Dehumidifier",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051665,
+"NA Estimate Ductless Minisplit",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051666,
+"NA Estimate Ductwork",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051668,
+"NA Estimate Furnace",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051669,
+"NA Estimate Gas Boiler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051670,
+"NA Estimate IAQ",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051673,
+"NA Estimate Oil Boiler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051674,
+"NA Estimate Oil Tank FHA",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051675,
+"NA Estimate Oil Tank FHW",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051676,
+"NA Estimate Oil to Gas FHA",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051677,
+"NA Estimate Oil to Gas FHW",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051679,
+"NA Estimate Replace Furnace & AC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600513,
+"NEST Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051752,
+"New A/C add-on",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051753,
+"New Water Supply",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051754,
+"New Wiring",
+false
+],
+[
+901238567,
+"hallerenterprises",
+309,
+"No AC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719727,
+"No Charge",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719728,
+"No Cool",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600217,
+"No Electric_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+310,
+"No Heat",
+false
+],
+[
+901238567,
+"hallerenterprises",
+285,
+"No Hot Water",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600482,
+"No hot water_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600021,
+"OB Leaking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600187,
+"OB No Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600357,
+"OB No Hot Watr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600186,
+"OB Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600185,
+"OB Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600235,
+"OB Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600022,
+"OF No Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600182,
+"OF Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600183,
+"OF Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600234,
+"OF Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719729,
+"Offered",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719730,
+"Oil Boiler - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719731,
+"Oil Furnace - Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600428,
+"Oil Tank Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600164,
+"Oil WH Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103584392,
+"Onsite Estimate - RSG ELEC Sales",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103584264,
+"Onsite Estimate - RSG HVAC Sales",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103574795,
+"Onsite Estimate - RSG PLUM Sales",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600014,
+"P-MainLineRepai_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600140,
+"P-Water OFF +3_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600139,
+"P-Water OFF_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600138,
+"P-Water ON_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051763,
+"PLM-Inspection",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224937,
+"PLM-Permit",
+true
+],
+[
+901238567,
+"hallerenterprises",
+33600642,
+"PM-59DRAIN_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600644,
+"PM-59ELECTRICAL_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600612,
+"PM-59FALL2020_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600643,
+"PM-59PLUMBING_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600605,
+"PM-59SPRING2020_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600640,
+"PM-59SPRING2021_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600615,
+"PM-59WINTER2021_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+148600002,
+"PM-79Fall2021_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600611,
+"PM-99HEROES_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600585,
+"PM-PROMO_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600410,
+"PMC - General_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600456,
+"PMC-Automation_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600060,
+"PMC-Coil Clean_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600072,
+"PMC-Controls_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600070,
+"PMC-CoolChiller_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600200,
+"PMC-Electrical_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600328,
+"PMC-Exhaust Fan_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600039,
+"PMC-Full Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600399,
+"PMC-Full Heat O_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600038,
+"PMC-Full Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600040,
+"PMC-Interim_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600613,
+"PMC-Jetter_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600199,
+"PMC-Plumbing_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600614,
+"PMC-Refrigeratn_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600380,
+"PMC-Solar_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600092,
+"PMC-VAV_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600338,
+"PMR-4S Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600334,
+"PMR-4S Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600339,
+"PMR-4S+ Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600335,
+"PMR-4S+ Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600340,
+"PMR-4SWH Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600336,
+"PMR-4SWH Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600341,
+"PMR-4SWH+ Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600337,
+"PMR-4SWH+ Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600565,
+"PMR-AA_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600258,
+"PMR-AC+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600203,
+"PMR-ACFreeRetro_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600445,
+"PMR-ACGF+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600436,
+"PMR-ACGF_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600259,
+"PMR-ACWH+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600211,
+"PMR-ACWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600202,
+"PMR-AC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600208,
+"PMR-Air Quality_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600406,
+"PMR-BP+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600206,
+"PMR-BP_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600344,
+"PMR-Cool + Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600096,
+"PMR-DV_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600105,
+"PMR-EAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600207,
+"PMR-EL_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600536,
+"PMR-GB(ST)+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600538,
+"PMR-GB(ST)WH+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600537,
+"PMR-GB(ST)WH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600535,
+"PMR-GB(ST)_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600281,
+"PMR-GB+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600161,
+"PMR-GBFreeRetro_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600280,
+"PMR-GBWH+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600279,
+"PMR-GBWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600160,
+"PMR-GB_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600263,
+"PMR-GF+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600210,
+"PMR-GF/EAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600209,
+"PMR-GF/HUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600198,
+"PMR-GFFreeRetro_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600454,
+"PMR-GFHM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600556,
+"PMR-GFST_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600262,
+"PMR-GFWH+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600244,
+"PMR-GFWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600197,
+"PMR-GF_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600291,
+"PMR-GN+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600025,
+"PMR-GN_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600435,
+"PMR-GP_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600321,
+"PMR-GT Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600317,
+"PMR-GT Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600322,
+"PMR-GT+ Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600318,
+"PMR-GT+ Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600264,
+"PMR-GT+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600223,
+"PMR-GTHPFreeRet_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600323,
+"PMR-GTWH Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600319,
+"PMR-GTWH Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600324,
+"PMR-GTWH+ Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600320,
+"PMR-GTWH+ Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600266,
+"PMR-GTWH+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600265,
+"PMR-GTWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600030,
+"PMR-GT_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600018,
+"PMR-General_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600260,
+"PMR-HP Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600170,
+"PMR-HP Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600284,
+"PMR-HP+ Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600267,
+"PMR-HP+ Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600171,
+"PMR-HPFreeRetro_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600455,
+"PMR-HPHM Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600282,
+"PMR-HPWH Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600268,
+"PMR-HPWH Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600283,
+"PMR-HPWH+ Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600269,
+"PMR-HPWH+ Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600173,
+"PMR-HUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600343,
+"PMR-Heat + Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600261,
+"PMR-MS Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600204,
+"PMR-MS Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600287,
+"PMR-MS+ Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600270,
+"PMR-MS+ Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600285,
+"PMR-MSWH Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600272,
+"PMR-MSWH Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600286,
+"PMR-MSWH+ Cool_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600271,
+"PMR-MSWH+ Heat_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600421,
+"PMR-MULTI_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600205,
+"PMR-MiniSpFreeR_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600256,
+"PMR-NSQA_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600540,
+"PMR-OB(ST)+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600542,
+"PMR-OB(ST)WH+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600541,
+"PMR-OB(ST)WH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600539,
+"PMR-OB(ST)_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600273,
+"PMR-OB+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600188,
+"PMR-OBFreeRetro_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600274,
+"PMR-OBWH+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600275,
+"PMR-OBWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600221,
+"PMR-OB_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600278,
+"PMR-OF+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600277,
+"PMR-OFWH+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600276,
+"PMR-OFWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600184,
+"PMR-OF_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600586,
+"PMR-SEA_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600579,
+"PMR-SMACGF+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600578,
+"PMR-SMACGF_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+148600003,
+"PMR-SMACOF+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600576,
+"PMR-SMAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600577,
+"PMR-SMART Dev_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600582,
+"PMR-SMHP+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600581,
+"PMR-SMHPWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600575,
+"PMR-SMHP_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600580,
+"PMR-SMMULTI_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600457,
+"PMR-SM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600548,
+"PMR-SP_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600424,
+"PMR-Tankless+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600425,
+"PMR-Tankless_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600254,
+"PMR-UV_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600353,
+"PMR-WC 30 Day_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600453,
+"PMR-WC AN_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600288,
+"PMR-WC RO3_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600257,
+"PMR-WC RO_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600142,
+"PMR-WC WS_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600347,
+"PMR-WC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600100,
+"PMR-WH Elec_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600001,
+"PMR-WH Gas_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600458,
+"PMR-WH Oil+_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600166,
+"PMR-WH Oil_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600331,
+"PMR-WHOME_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600408,
+"PMR-WP_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600570,
+"PMR-WRC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600247,
+"PMR-WSFreeRetro_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600572,
+"PMR-Wine Room_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600571,
+"PMR-Wine_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600569,
+"PMR-_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600573,
+"P_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+296,
+"Panel Upgrade",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051758,
+"Panel Upgrade or replacement",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600253,
+"PanelReplace_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719732,
+"Phase Monitor",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051759,
+"Pipe",
+false
+],
+[
+901238567,
+"hallerenterprises",
+286,
+"Pipe Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600241,
+"Pipe Leaking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600533,
+"Plumb Multi_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719733,
+"Plumbing",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719734,
+"Plumbing Callback",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051760,
+"Plumbing Com Inspection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051761,
+"Plumbing Commercial Callback",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051762,
+"Plumbing Commercial Install Callback",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719735,
+"Plumbing Inspection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719736,
+"Plumbing Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051768,
+"Pool Heater",
+false
+],
+[
+901238567,
+"hallerenterprises",
+297,
+"Power Outage",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051769,
+"Pressure Reducing Valve",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051770,
+"Preventative Maintenance (HVAC) - no membership",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600432,
+"Propne Tank Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600599,
+"Quote ELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600398,
+"Quote HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600492,
+"Quote PLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600566,
+"Quote-NEST_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+1016802827,
+"R-Estimate-Creative",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051667,
+"R-Estimate-DC-Excavation/Dig",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499467420,
+"R-Estimate-DC-Sewer Line",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499432993,
+"R-Estimate-ELEC-Car Charger",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499461915,
+"R-Estimate-ELEC-Generator",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499469618,
+"R-Estimate-ELEC-Rewire/Remodel",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499461247,
+"R-Estimate-ELEC-Service Replacement",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224938,
+"R-Estimate-HND-Handyman",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224939,
+"R-Estimate-HVAC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499467020,
+"R-Estimate-HVAC-AC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499433131,
+"R-Estimate-HVAC-Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499460383,
+"R-Estimate-HVAC-Duct Modification",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499477019,
+"R-Estimate-HVAC-Furnace",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224940,
+"R-Estimate-HVAC-Go Back",
+false
+],
+[
+901238567,
+"hallerenterprises",
+499431855,
+"R-Estimate-HVAC-Heat Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499459114,
+"R-Estimate-HVAC-Mini Split / Ductless",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224941,
+"R-Estimate-HVAC-Oil to Gas",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499458190,
+"R-Estimate-PLM-Remodel",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224942,
+"R-Estimate-PLM-Sump Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224943,
+"R-Estimate-PLM-Sump Pump-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224944,
+"R-Estimate-PLM-Tankless Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224945,
+"R-Estimate-PLM-Tankless Water Heater-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499427615,
+"R-Estimate-PLM-Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224946,
+"R-Estimate-PLM-Water Heater-6+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+499435832,
+"R-Estimate-PLM-Water Quality",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224947,
+"R-HVAC-$125 AC Tune Up",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224948,
+"R-HVAC-$125 AC Tune Up-10+",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224949,
+"R-HVAC-$49 Heating Tune Up",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224950,
+"R-HVAC-$49 Heating Tune Up-10+",
+false
+],
+[
+901238567,
+"hallerenterprises",
+659049408,
+"R-HVAC-$59 AC Tune Up",
+true
+],
+[
+901238567,
+"hallerenterprises",
+896990580,
+"R-HVAC-$59 AC Tune Up-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224951,
+"R-HVAC-$59 Heating Check",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224952,
+"R-HVAC-$59 Heating Check-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+503664779,
+"R-HVAC-$68 Cooling Clean & Check",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224953,
+"R-HVAC-$68 Cooling Clean & Check-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224954,
+"R-HVAC-$79 AC Tune Up",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224955,
+"R-HVAC-$79 AC Tune Up-10+",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224956,
+"R-HVAC-$79 Heating Tune Up",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224957,
+"R-HVAC-$79 Heating Tune Up-10+",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224958,
+"R-HVAC-$99 Heating Tune Up",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898224959,
+"R-HVAC-$99 Heating Tune Up-10+",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051698,
+"R-Install-GEN-Generator",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224960,
+"R-Install-GEN-Recall",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76824937,
+"R-Install-HVAC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051723,
+"R-Install-HVAC-AC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224961,
+"R-Install-HVAC-AC Start-up",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76824809,
+"R-Install-HVAC-Air Handler/Heat Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051739,
+"R-Install-HVAC-Boiler-Gas",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051725,
+"R-Install-HVAC-Boiler-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224962,
+"R-Install-HVAC-Boiler-Oil to Gas",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76822250,
+"R-Install-HVAC-Boiler-Steam",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224963,
+"R-Install-HVAC-Combi Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051646,
+"R-Install-HVAC-Duct Mods",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051648,
+"R-Install-HVAC-Ductless/Mini-Split",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051732,
+"R-Install-HVAC-Furnace & AC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224964,
+"R-Install-HVAC-Furnace & AC-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051690,
+"R-Install-HVAC-Furnace-Gas",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76824553,
+"R-Install-HVAC-Furnace-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224965,
+"R-Install-HVAC-Furnace-Oil to Gas",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76826473,
+"R-Install-HVAC-Geothermal",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051823,
+"R-Install-HVAC-Indirect Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+497993886,
+"R-Install-HVAC-Recall",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224966,
+"R-Install-HVAC-Recall-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224967,
+"R-Install-HVAC-Skim Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+541160165,
+"R-Maint-Blank",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103143690,
+"R-Maint-DUCT-Dryer Vent",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147400,
+"R-Maint-ELEC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148040,
+"R-Maint-GEN",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145865,
+"R-Maint-GEN-Generator (Kohler)",
+true
+],
+[
+901238567,
+"hallerenterprises",
+140778117,
+"R-Maint-HVAC-Air Cleaners",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103084680,
+"R-Maint-HVAC-Air Conditioner",
+true
+],
+[
+901238567,
+"hallerenterprises",
+140781700,
+"R-Maint-HVAC-Air Purifiers",
+true
+],
+[
+901238567,
+"hallerenterprises",
+140784003,
+"R-Maint-HVAC-Air Scrubber",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103143817,
+"R-Maint-HVAC-Atmos Aire",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103146888,
+"R-Maint-HVAC-Boiler-Gas",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147272,
+"R-Maint-HVAC-Boiler-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103144330,
+"R-Maint-HVAC-Boiler-Steam",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147402,
+"R-Maint-HVAC-Clean Effects",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103144074,
+"R-Maint-HVAC-Cooling 4S",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148552,
+"R-Maint-HVAC-Cooling Heat Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145097,
+"R-Maint-HVAC-Dehumidifier",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103149064,
+"R-Maint-HVAC-Electronic Air Cleaner",
+true
+],
+[
+901238567,
+"hallerenterprises",
+437027284,
+"R-Maint-HVAC-Energy Recovery Ventilator",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224968,
+"R-Maint-HVAC-Furnace-Electric",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103147016,
+"R-Maint-HVAC-Furnace-Gas",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145609,
+"R-Maint-HVAC-Furnace-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224969,
+"R-Maint-HVAC-Furnace-Steam",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148296,
+"R-Maint-HVAC-Geothermal",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103144331,
+"R-Maint-HVAC-HEPA Filtration System",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103146633,
+"R-Maint-HVAC-Heat Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147784,
+"R-Maint-HVAC-Heating 4S",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148424,
+"R-Maint-HVAC-Heating GeoThermal",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147144,
+"R-Maint-HVAC-Heating MiniSplit",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103149192,
+"R-Maint-HVAC-Humidifier",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103149320,
+"R-Maint-HVAC-Humidifier-Steam",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103149448,
+"R-Maint-HVAC-LifeBreath",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103146760,
+"R-Maint-HVAC-Mini-Split",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103149576,
+"R-Maint-HVAC-REME Air Purifier",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147401,
+"R-Maint-HVAC-Ultraviolet Light",
+true
+],
+[
+901238567,
+"hallerenterprises",
+427106910,
+"R-Maint-Home Depot",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103146889,
+"R-Maint-PLM",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103146890,
+"R-Maint-PLM-2 UCH Filtration",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148808,
+"R-Maint-PLM-Acid Neutralizer",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147785,
+"R-Maint-PLM-Gas Boiler (Steam)",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148168,
+"R-Maint-PLM-Grinder Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103144714,
+"R-Maint-PLM-Oil Boiler (Steam)",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148936,
+"R-Maint-PLM-Reverse Osmosis",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103148680,
+"R-Maint-PLM-Sewer Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+210170752,
+"R-Maint-PLM-Sump Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147656,
+"R-Maint-PLM-Tankless Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+450120125,
+"R-Maint-PLM-UV (Plumbing)",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224970,
+"R-Maint-PLM-Water Heater",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103147528,
+"R-Maint-PLM-Water Heater-Electric",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145737,
+"R-Maint-PLM-Water Heater-Gas",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103144457,
+"R-Maint-PLM-Water Heater-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145993,
+"R-Maint-PLM-Water Softener",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145994,
+"R-Maint-PLM-Water Softener w/K-Life",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103147786,
+"R-Maint-PLM-Well Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051632,
+"R-Repair-DC-Camera Sewer",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051644,
+"R-Repair-DC-Drain/Clog",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224971,
+"R-Repair-DC-Excavation/Dig",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224972,
+"R-Repair-DC-Jet",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051748,
+"R-Repair-DC-Main Line Clog",
+true
+],
+[
+901238567,
+"hallerenterprises",
+593946735,
+"R-Repair-DC-Pipe Lining",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224973,
+"R-Repair-DC-Sewer Ejector Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224974,
+"R-Repair-DC-Sewer Ejector Pump-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051796,
+"R-Repair-DC-Sewer Line",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051797,
+"R-Repair-DC-Sewer Odor",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051784,
+"R-Repair-ELEC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+76826729,
+"R-Repair-ELEC-Electrical Panel / Upgrade",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051696,
+"R-Repair-GEN-Generator",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224975,
+"R-Repair-GEN-Generator-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224976,
+"R-Repair-HND-Handyman",
+false
+],
+[
+901238567,
+"hallerenterprises",
+907623823,
+"R-Repair-HVAC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051755,
+"R-Repair-HVAC-AC/No AC",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224977,
+"R-Repair-HVAC-AC/No AC-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051706,
+"R-Repair-HVAC-Air Handler/Heat Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224978,
+"R-Repair-HVAC-Air Handler/Heat Pump-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051691,
+"R-Repair-HVAC-Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224979,
+"R-Repair-HVAC-Boiler-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224980,
+"R-Repair-HVAC-Boiler-20+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051756,
+"R-Repair-HVAC-Boiler-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224981,
+"R-Repair-HVAC-Boiler-Oil-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224982,
+"R-Repair-HVAC-Boiler-Oil-20+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+415827390,
+"R-Repair-HVAC-Boiler-Steam",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224983,
+"R-Repair-HVAC-Boiler-Steam-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224984,
+"R-Repair-HVAC-Boiler-Steam-20+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051634,
+"R-Repair-HVAC-CO Leak",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224985,
+"R-Repair-HVAC-Combi Boiler",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224986,
+"R-Repair-HVAC-Combi Boiler-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224987,
+"R-Repair-HVAC-Combi Boiler-20+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051639,
+"R-Repair-HVAC-Dehumidifier",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224988,
+"R-Repair-HVAC-Dehumidifier-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103185416,
+"R-Repair-HVAC-Duct Cleaning",
+true
+],
+[
+901238567,
+"hallerenterprises",
+907605753,
+"R-Repair-HVAC-Duct Modification",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051693,
+"R-Repair-HVAC-Furnace",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224989,
+"R-Repair-HVAC-Furnace-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224990,
+"R-Repair-HVAC-Furnace-20+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051757,
+"R-Repair-HVAC-Furnace-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224991,
+"R-Repair-HVAC-Furnace-Oil-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224992,
+"R-Repair-HVAC-Furnace-Oil-20+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051700,
+"R-Repair-HVAC-GeoThermal",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224993,
+"R-Repair-HVAC-GeoThermal-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224994,
+"R-Repair-HVAC-GeoThermal-20+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051712,
+"R-Repair-HVAC-Humidifier",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224995,
+"R-Repair-HVAC-Humidifier-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+962177634,
+"R-Repair-HVAC-Maintenance",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103145608,
+"R-Repair-HVAC-Mini-Split",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224996,
+"R-Repair-HVAC-Mini-Split-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224997,
+"R-Repair-HVAC-Pool Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224998,
+"R-Repair-HVAC-Pool Heater-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+440175177,
+"R-Repair-HVAC-Radiant Heat",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898224999,
+"R-Repair-HVAC-Radiant Heat-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225000,
+"R-Repair-HVAC-Tstat",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051767,
+"R-Repair-PLM",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051629,
+"R-Repair-PLM-Backflow Preventer",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103185160,
+"R-Repair-PLM-Booster Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225001,
+"R-Repair-PLM-Booster Pump-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225002,
+"R-Repair-PLM-Dewinterize",
+false
+],
+[
+901238567,
+"hallerenterprises",
+439866298,
+"R-Repair-PLM-Dryer Vent",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051688,
+"R-Repair-PLM-Frozen Pipes/Burst Pipes",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051694,
+"R-Repair-PLM-Gas Leak",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225003,
+"R-Repair-PLM-Gas Piping",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225004,
+"R-Repair-PLM-Indirect Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225005,
+"R-Repair-PLM-Indirect Water Heater-12+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103185544,
+"R-Repair-PLM-Plumbing Leak",
+true
+],
+[
+901238567,
+"hallerenterprises",
+103185672,
+"R-Repair-PLM-Sump Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225006,
+"R-Repair-PLM-Sump Pump-7+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051830,
+"R-Repair-PLM-Tankless Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225007,
+"R-Repair-PLM-Tankless Water Heater-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051822,
+"R-Repair-PLM-Water Heater",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225008,
+"R-Repair-PLM-Water Heater-6+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051825,
+"R-Repair-PLM-Water Heater-Oil",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225009,
+"R-Repair-PLM-Water Heater-Oil-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225010,
+"R-Repair-PLM-Water Lines",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051835,
+"R-Repair-PLM-Water Quality",
+true
+],
+[
+901238567,
+"hallerenterprises",
+43051836,
+"R-Repair-PLM-Well Pump",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225011,
+"R-Repair-PLM-Well Pump-10+",
+true
+],
+[
+901238567,
+"hallerenterprises",
+898225012,
+"R-Repair-PLM-Winterize",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600608,
+"RA-HOMEX-ELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600610,
+"RA-HOMEX-HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600609,
+"RA-HOMEX-PLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600607,
+"RA-HOMEX_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600498,
+"RNC-1010_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600499,
+"RNC-1040_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600500,
+"RNC-1050_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600501,
+"RNC-1080_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600502,
+"RNC-1500_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600510,
+"RNC-2020_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600494,
+"RNC-2040_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600495,
+"RNC-2045_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600496,
+"RNC-2050_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600497,
+"RNC-2070_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600511,
+"RNC-2500_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600503,
+"RNC-3000_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600504,
+"RNC-3010_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600505,
+"RNC-3020_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600506,
+"RNC-3030_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600507,
+"RNC-3040_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600508,
+"RNC-3050_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600509,
+"RNC-3500_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600019,
+"RNC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600158,
+"RO Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600157,
+"RO Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+401638633,
+"RSG Install Hold Job",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600515,
+"RT-1010_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600516,
+"RT-1040_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600517,
+"RT-1050_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600518,
+"RT-1080_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600519,
+"RT-1500_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600520,
+"RT-2020_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600521,
+"RT-2040_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600522,
+"RT-2045_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600523,
+"RT-2050_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600524,
+"RT-2070_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600525,
+"RT-2500_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600526,
+"RT-3000_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600527,
+"RT-3010_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600528,
+"RT-3020_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600529,
+"RT-3030_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600530,
+"RT-3040_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600531,
+"RT-3050_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600532,
+"RT-3500_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600418,
+"RT-ELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600417,
+"RT-HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600420,
+"RT-MULTI_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600419,
+"RT-PLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719743,
+"RTU",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600568,
+"RWRCx_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051774,
+"Radiator / Radiator Valves",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058423,
+"Reach in Cooler High Temperature",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058424,
+"Reach in Cooler Icing",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058425,
+"Reach in Cooler Light Issue",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058426,
+"Reach in Cooler Noisy",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058427,
+"Reach in Cooler Not Operating",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058429,
+"Reach in Cooler Water Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051642,
+"Recall - Drain Cleaning",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051649,
+"Recall - Electric Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051653,
+"Recall - Electric Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051719,
+"Recall - HVAC Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051720,
+"Recall - HVAC Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051765,
+"Recall - PLMB Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051766,
+"Recall - Plumbing Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600475,
+"RefrigRecovery_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719737,
+"Refrigeration",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600159,
+"Relocate Equip_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600470,
+"Reme Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600471,
+"Reme Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719738,
+"Remodel",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103584136,
+"Remote Estimate - RSG ELEC Sales",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103095560,
+"Remote Estimate - RSG HVAC Sales",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103577225,
+"Remote Estimate - RSG PLUM Sales",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051775,
+"Remote Estimate Condenser Replacement",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051776,
+"Remote Estimate Dehumidifier",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051777,
+"Remote Estimate Ductless Minisplit",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051778,
+"Remote Estimate Ductwork",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051779,
+"Remote Estimate Furnace",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051780,
+"Remote Estimate IAQ",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051781,
+"Remote Estimate Oil Tank FHA",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051782,
+"Remote Estimate Oil to Gas FHA",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051783,
+"Remote Estimate Replace Furnace & AC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719739,
+"Rental Equipment Removal",
+false
+],
+[
+901238567,
+"hallerenterprises",
+440174516,
+"Repair - Electric Radiant Heat",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051657,
+"Repair - Electrical Wiring",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051650,
+"Repair - Furnace - Electric (FHA)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051772,
+"Repair - Furnace - Propane (FHA)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051721,
+"Repair - Icemaker",
+false
+],
+[
+901238567,
+"hallerenterprises",
+440178989,
+"Repair - Oil Radiant Heat",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051771,
+"Repair - Propane Boiler (FHA)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051795,
+"Repair - Sewer Ejector Pump",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051831,
+"Repair - Water Heater - Electric",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051832,
+"Repair - Water Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051834,
+"Repair - Water Softener",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600602,
+"Repair ELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+90131969,
+"Repair Generator Kohler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051699,
+"Repair Geothermal",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600600,
+"Repair HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600601,
+"Repair PLUM_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051828,
+"Repair Water Heater - Propane",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051785,
+"Replace AC",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051786,
+"Replace Boiler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051787,
+"Replace Furnace",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051788,
+"Replace Furnace w/ AC addon",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600098,
+"Resi ELEC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719740,
+"Residential Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719741,
+"Residential Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+298,
+"Rewire/Wiring Issue",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600430,
+"Rheem SVB 17/18_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600431,
+"Rheem SVB 17_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051790,
+"Root-x",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051791,
+"Rough & Finish",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051792,
+"Rough In",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719742,
+"RoughIn",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719744,
+"SA - Commercial",
+true
+],
+[
+901238567,
+"hallerenterprises",
+945719745,
+"SA Cooling",
+true
+],
+[
+901238567,
+"hallerenterprises",
+945719746,
+"SA Heating",
+true
+],
+[
+901238567,
+"hallerenterprises",
+945719747,
+"SA Oil",
+false
+],
+[
+901238567,
+"hallerenterprises",
+443801190,
+"SE - Maintenance",
+true
+],
+[
+901238567,
+"hallerenterprises",
+33600490,
+"SEA Gen HVAC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600491,
+"SEA Gen Plum_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600564,
+"SEA No AC Attic_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600606,
+"SEA RA_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600028,
+"SVC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600552,
+"Sales_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719748,
+"Salt Delivery",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600330,
+"Saturday_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600390,
+"Senior Tech HVC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600423,
+"Senior Tech PLU_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051793,
+"SensiAlert",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600584,
+"SensiAlert_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600590,
+"Septic Pump Rp_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600512,
+"SepticAlarmNW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719749,
+"Service Callback",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719750,
+"Service Emergency",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719751,
+"Service Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600010,
+"Sewer Lin Instl_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600155,
+"Sewer Line Rep_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600332,
+"Sewer Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600591,
+"Sewer Pump Rp_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719752,
+"Sewer Repipe",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600478,
+"SewerPumpNW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051798,
+"Sheetmetal",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600356,
+"ShopTime_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051799,
+"Shower",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600314,
+"Shower Fixture_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051800,
+"Sink",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600468,
+"Sink Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051801,
+"Skim Boiler (for new install)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+287,
+"Slab Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719753,
+"Slab Leak Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719754,
+"Smelly Water",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719755,
+"Smoke Test",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051802,
+"Smoke Test - Drains",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051803,
+"Solar",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600033,
+"Solar_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719756,
+"Special Projects",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051804,
+"Spigot",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051805,
+"Sprinkler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719757,
+"StartUp",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051806,
+"Steam Gas",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051807,
+"Steam Humidifier Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051808,
+"Steam Oil",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051809,
+"Steam Propane",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600467,
+"SteamHUM Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051810,
+"Subcontractor Work",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719758,
+"Sump Pump",
+false
+],
+[
+901238567,
+"hallerenterprises",
+288,
+"Sump Pump - OLD",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719759,
+"Sump Pump Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719760,
+"Sump Pump Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600239,
+"SumpPumpInsta_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600248,
+"SumpPumpNW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600249,
+"SumpPumpRepai_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+299,
+"Surge Protection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600304,
+"Swartz_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+76827241,
+"TEST OPPMAN SERVICETITAN INTEGRATION",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600290,
+"TRUCKSTOCKTRANS_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600289,
+"TRUCKSTOCK_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600149,
+"TXV Replace_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719761,
+"Thermostat",
+false
+],
+[
+901238567,
+"hallerenterprises",
+311,
+"Thermostat - OLD",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719762,
+"Thermostat Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600044,
+"TimeOff_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051811,
+"Toilet",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719763,
+"Toilet Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719764,
+"Toilet Replacement",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600144,
+"ToiletInstal_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600237,
+"ToiletLeaking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600143,
+"ToiletRepair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600042,
+"TrainingTime_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600394,
+"Trane SVB020A_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600429,
+"Trane SVB026A_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600407,
+"Trane SVB033A_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719765,
+"Trenchless",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719766,
+"TrimOut",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600439,
+"Tstat Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600150,
+"Tstat Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051812,
+"Tub",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600484,
+"Tub Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600393,
+"Tub Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719767,
+"Tune Up",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051813,
+"Tune-up Special",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719768,
+"U-Fill",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600298,
+"UV HVAC Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600147,
+"UV Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600133,
+"UV P Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600132,
+"UV PLUM Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719769,
+"UV/MPG Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051814,
+"Urinal",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600446,
+"Urinal Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600384,
+"VacationTime_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051816,
+"Video",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600351,
+"WC 30 Day_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600219,
+"WC Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600099,
+"WH El LWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600101,
+"WH El NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600102,
+"WH El Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600103,
+"WH El Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600227,
+"WH El Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600409,
+"WH Eternal Lk_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600218,
+"WH Eternal NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600255,
+"WH Eternal Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600015,
+"WH Gas LWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600017,
+"WH Gas NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600027,
+"WH Gas Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600009,
+"WH Gas Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600229,
+"WH Gas Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600545,
+"WH Insp FS_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600179,
+"WH Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600557,
+"WH NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600007,
+"WH Oil LWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600006,
+"WH Oil NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600302,
+"WH Oil Noisy_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600165,
+"WH Oil Odor_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600236,
+"WH Oil Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600452,
+"WH Tankless LWH_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600151,
+"WH Tankless NHW_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600385,
+"WH Tankless Rpr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600011,
+"WHC_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600567,
+"WRC repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600153,
+"WS Install_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600243,
+"WS NotWorking_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600238,
+"WS Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058432,
+"Walk in Cooler Door Issue",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058433,
+"Walk in Cooler High Temperature",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058434,
+"Walk in Cooler Icing",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058435,
+"Walk in Cooler Noisy",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058436,
+"Walk in Cooler Not Operating",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058437,
+"Walk in Cooler Other",
+false
+],
+[
+901238567,
+"hallerenterprises",
+51058438,
+"Walk in Cooler Water Leak",
+false
+],
+[
+901238567,
+"hallerenterprises",
+898225013,
+"Walkthrough / Site Visit",
+false
+],
+[
+901238567,
+"hallerenterprises",
+148600004,
+"WallToWall_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051818,
+"Warehouse Mechanical/New Construction Job",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719770,
+"Warranty",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719771,
+"Warranty1",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051819,
+"Washing Machine",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051820,
+"Water Filter",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051821,
+"Water Fountain / Bubbler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+289,
+"Water Heater",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051824,
+"Water Heater - Gas Indirect (Repair)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051827,
+"Water Heater - Oil Indirect (Repair)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719772,
+"Water Heater Flush",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719773,
+"Water Heater Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719774,
+"Water Heater Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600141,
+"Water Leak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051833,
+"Water Quailty Test",
+false
+],
+[
+901238567,
+"hallerenterprises",
+103185288,
+"Water Quality Test",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719775,
+"Water Repipe",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719776,
+"Water Softener Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719777,
+"Water Softener Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719778,
+"Water Softner",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719779,
+"Water Test Review / Estimate",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719780,
+"Water Treatment",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719781,
+"Water Treatment Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719782,
+"Water Treatment Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600476,
+"WaterFountLeak_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600137,
+"WaterSvcInstl_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600472,
+"WaterSvcRepair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600592,
+"WaterTreatment_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719783,
+"Well Chlorination",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600131,
+"Well No Water_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600480,
+"Well Pump Repr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600360,
+"Well Tank Repr_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051837,
+"Wine Cooler",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600372,
+"Wine Cooler_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051838,
+"Winterize (PLUM)",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600130,
+"Winterize_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+33600383,
+"Zoning Repair_SamPro",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719784,
+"Zoning System",
+false
+],
+[
+901238567,
+"hallerenterprises",
+43051839,
+"Zoning System / Balancing",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719613,
+"[E]Breaker Tripping",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719614,
+"[E]Car Charging Station Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719615,
+"[E]Car Charging Station Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719616,
+"[E]Ceiling Fan Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719617,
+"[E]Circuits Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719618,
+"[E]Dimmer Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719619,
+"[E]Doorbell Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719620,
+"[E]Electrical Inspection",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719621,
+"[E]Electrical Repair",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719622,
+"[E]Estimate Panel Upgrade",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719623,
+"[E]Generator Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719624,
+"[E]Generator Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719625,
+"[E]No Power",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719626,
+"[E]Outlets/Switches",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719627,
+"[E]Panel Upgrade",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719628,
+"[E]Partial Power",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719629,
+"[E]Phone/Data/TV/Speaker",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719630,
+"[E]Troubleshooting",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719631,
+"[H] Attic Fan Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719632,
+"[H] Condenser Install",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719633,
+"[H] Warranty",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719635,
+"[H]AC Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719636,
+"[H]Furnace/AC Maintenance",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719634,
+"[H][E]Attic Fan Service",
+false
+],
+[
+901238567,
+"hallerenterprises",
+945719637,
+"[P] Warranty",
+false
+],
+[
+901238567,
+"hallerenterprises",
+148600005,
+"xGen Repair_SamPro",
+false
+],
+[
+1925646101,
+"homextemplate",
+1000034,
+"$79 Heat Clean/Check",
+false
+],
+[
+1925646101,
+"homextemplate",
+1000035,
+"Backflow Preventer",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000036,
+"CO Leak",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000055,
+"CSG Install Electric",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000056,
+"CSG Install T&M HVAC",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000057,
+"CSG PM - Jetting",
+true
+],
+[
+1925646101,
+"homextemplate",
+398,
+"Clogged Drain",
+true
+],
+[
+1925646101,
+"homextemplate",
+399,
+"Clogged Toilet",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000037,
+"Comm Elec Bucket Truck ",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000038,
+"Comm Elec Lift Indoor",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000039,
+"Comm Elec Onsite Estimate",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000040,
+"Comm HVAC Cooling Tower",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000041,
+"Comm HVAC Dehum Repair",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000042,
+"Comm HVAC No Heat",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000043,
+"Comm HVAC Oil Water Heater Issue",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000044,
+"Comm HVAC Rooftop Unit Repair",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000045,
+"Comm HVAC VAV System",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000049,
+"Comm PM-CoolChiller",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000050,
+"Comm PM-Full Cool",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000051,
+"Comm PM-Full Heat",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000052,
+"Comm PM-Full Heat Oil",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000053,
+"Comm PM-General",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000054,
+"Comm PM-Interim",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000046,
+"Comm Plum Gas Leak",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000047,
+"Comm Plum Sewer Line",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000048,
+"Comm Plum Water Leak",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000058,
+"Drainage / Clog",
+true
+],
+[
+1925646101,
+"homextemplate",
+425,
+"Dryer Vent Cleaning",
+true
+],
+[
+1925646101,
+"homextemplate",
+426,
+"Duct Cleaning",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000059,
+"Duct Mods",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000060,
+"Electrical Assessment",
+true
+],
+[
+1925646101,
+"homextemplate",
+427,
+"Equipment Install",
+true
+],
+[
+1925646101,
+"homextemplate",
+400,
+"Estimate",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000061,
+"Estimate Drain Clean/Televising",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000062,
+"Estimate New Water Supply",
+true
+],
+[
+1925646101,
+"homextemplate",
+428,
+"Filter Change",
+true
+],
+[
+1925646101,
+"homextemplate",
+401,
+"Fixture Install",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000063,
+"Frozen Pipes/Burst Pipes",
+true
+],
+[
+1925646101,
+"homextemplate",
+402,
+"Garbage Disposal",
+true
+],
+[
+1925646101,
+"homextemplate",
+415,
+"Generator Install",
+true
+],
+[
+1925646101,
+"homextemplate",
+101666,
+"Imported Default JobType",
+false
+],
+[
+1925646101,
+"homextemplate",
+403,
+"Inspection",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000064,
+"Install - Boiler - Gas",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000065,
+"Install - Boiler - Oil",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000066,
+"Install - Boiler - Steam",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000067,
+"Install - Electrical",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000068,
+"Install - Furnace - Gas",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000069,
+"Install - Indirect Water Heater - Gas",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000070,
+"Install - Panel Upgrade",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000071,
+"Install - Plumbing Remodel",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000072,
+"Install - Water Heater - Gas",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000073,
+"Install - Water Heater - Propane",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000074,
+"Install Misc Plum",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000075,
+"Install Tankless Water Heater",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000076,
+"Install Water Lines",
+true
+],
+[
+1925646101,
+"homextemplate",
+404,
+"Leaky Faucet",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000077,
+"Maintenance - 2 UCH Filtration",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000078,
+"Maintenance - Acid Neutralizer",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000079,
+"Maintenance - Air Cleaners",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000080,
+"Maintenance - Air Conditioner",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000081,
+"Maintenance - Boiler - Steam",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000082,
+"Maintenance - Cooling Heat Pump",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000083,
+"Maintenance - Cooling MiniSplit",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000084,
+"Maintenance - Dryer Vent",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000085,
+"Maintenance - Heating 4S",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000086,
+"Maintenance - Heating GeoThermal",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000087,
+"Maintenance - Heating Heat Pump",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000088,
+"Maintenance - Home Depot",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000089,
+"Maintenance - Humidifer (Steam)",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000090,
+"Maintenance - Sewer Pump",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000091,
+"Maintenance - Tankless Water Heater",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000093,
+"Maintenance - UV (Plumbing)",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000092,
+"Maintenance - Ultraviolet Light",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000094,
+"Maintenance - Water Heater - Electric",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000095,
+"Maintenance - Water Heater - Oil",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000096,
+"Maintenance - Water Softener",
+true
+],
+[
+1925646101,
+"homextemplate",
+429,
+"No AC",
+true
+],
+[
+1925646101,
+"homextemplate",
+430,
+"No Heat",
+true
+],
+[
+1925646101,
+"homextemplate",
+405,
+"No Hot Water",
+true
+],
+[
+1925646101,
+"homextemplate",
+416,
+"Panel Upgrade",
+true
+],
+[
+1925646101,
+"homextemplate",
+406,
+"Pipe Leak",
+true
+],
+[
+1925646101,
+"homextemplate",
+417,
+"Power Outage",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000097,
+"Recall - HVAC Install",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000098,
+"Repair - Dehumidifier",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000099,
+"Repair - Dryer Vent",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000100,
+"Repair - Electric Radiant Heat",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000101,
+"Repair - Gas Furnace",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000102,
+"Repair - Gas Radiant Heat",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000103,
+"Repair - Heat Pump",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000104,
+"Repair Water Heater - Electric",
+true
+],
+[
+1925646101,
+"homextemplate",
+418,
+"Rewire/Wiring Issue",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000105,
+"Rough & Finish",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000106,
+"SE - Maintenance",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000107,
+"SensiAlert",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000108,
+"Sewer Line",
+true
+],
+[
+1925646101,
+"homextemplate",
+407,
+"Slab Leak",
+true
+],
+[
+1925646101,
+"homextemplate",
+408,
+"Sump Pump",
+true
+],
+[
+1925646101,
+"homextemplate",
+419,
+"Surge Protection",
+true
+],
+[
+1925646101,
+"homextemplate",
+431,
+"Thermostat",
+true
+],
+[
+1925646101,
+"homextemplate",
+1000109,
+"Warehouse Mechanical/New Construction Job",
+true
+],
+[
+1925646101,
+"homextemplate",
+409,
+"Water Heater",
+true
+]
+],
+"resultSetMetaData": {
+"rowType": [
+{
+"name": "_TENANT_ID"
+},
+{
+"name": "_TENANT_NAME"
+},
+{
+"name": "ID"
+},
+{
+"name": "NAME"
+},
+{
+"name": "ACTIVE"
+}
+],
+"numRows": 1581
+}
+}
+}

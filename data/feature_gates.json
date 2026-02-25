@@ -1,0 +1,100 @@
+{
+"result_set": {
+"data": [
+[
+901238567,
+"hallerenterprises",
+901238567,
+"Eastern Standard Time",
+"America/Cancun",
+"HxSGPriceBook, Carrier",
+null,
+null,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+0
+],
+[
+1925646101,
+"homextemplate",
+1925646101,
+"Eastern Standard Time",
+"America/Cancun",
+"HxSGPriceBook",
+null,
+null,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+0
+]
+],
+"resultSetMetaData": {
+"rowType": [
+{
+"name": "_TENANT_ID"
+},
+{
+"name": "_TENANT_NAME"
+},
+{
+"name": "_TENANT_ID"
+},
+{
+"name": "timeZone"
+},
+{
+"name": "DW_TIMEZONE"
+},
+{
+"name": "pricebookStagingAreaProviders"
+},
+{
+"name": "countries"
+},
+{
+"name": "culture"
+},
+{
+"name": "useNumberAddressUnits"
+},
+{
+"name": "enableEmployeeTimesheets"
+},
+{
+"name": "enableChargeablePOLineItems"
+},
+{
+"name": "matchOnItemQuantityOnJobCalculationForEquipment"
+},
+{
+"name": "enablePurchasingModule"
+},
+{
+"name": "displayPersistedGrossPayItems"
+},
+{
+"name": "displayPerformanceLaborPayInJobCosting"
+},
+{
+"name": "useSimpleLaborBurden"
+},
+{
+"name": "enableNewGrossPayItems"
+}
+],
+"numRows": 2
+}
+}
+}

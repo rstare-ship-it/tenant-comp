@@ -1,0 +1,3 @@
+# Local env with credentials – do not commit
+.env
+.DS_Store
